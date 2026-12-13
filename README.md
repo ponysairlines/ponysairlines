@@ -1,1 +1,1 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=First+line+of+text;Second+line+of+text)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Studying%2C+networking...;Using+Claude..+and+ChatGPT;building+small+utilites...+that+no-one+asked+for)](https://git.io/typing-svg)
